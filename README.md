@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👑 Saurusius
+# Saurusius
 
 ### Modules Foundry VTT · Mini-jeux · Outils Pathfinder 2e · Écosystème Ravel
 
