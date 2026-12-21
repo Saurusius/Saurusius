@@ -1,134 +1,132 @@
 <div align="center">
 
-# Saurusius
+# 👋 Salut, moi c'est Saurusius !
 
-### Applications desktop & web · Modules Foundry VTT · Jeux · Pathfinder 2e
+**Créateur de modules Foundry VTT, de jeux et d'outils pour les rôlistes.**
 
-Je transforme des idées de table, des besoins de MJ et des concepts parfois beaucoup trop ambitieux en projets concrets, jouables et agréables à utiliser.
+🎲 Pathfinder 2e · 🖥️ Applications desktop et web · 🛠️ Développement communautaire
+
+Je transforme les idées de table, les besoins des MJ et les concepts parfois beaucoup trop ambitieux en projets concrets, jouables et agréables à utiliser.
 
 [![Foundry VTT](https://img.shields.io/badge/Foundry%20VTT-v14-7b2d2d?style=for-the-badge)](https://foundryvtt.com/)
 [![Pathfinder 2e](https://img.shields.io/badge/Pathfinder-2e-8b1e1e?style=for-the-badge)](https://paizo.com/pathfinder)
-[![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=for-the-badge&logo=javascript)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![GitHub](https://img.shields.io/badge/GitHub-333333?style=for-the-badge&logo=github)](https://github.com/Saurusius)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Soutenir_mes_projets-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/Saurusius)
 
 </div>
 
 ---
 
-## 🖥️ Écosystème Ravel
+## 🔥 Écosystème Ravel
 
-### Ravel Launcher
+Des outils dédiés à la communauté Ravel, pour rapprocher les joueurs, leurs parties et les ressources Pathfinder.
+
+### 🚀 [Ravel Launcher](https://github.com/Saurusius/ravel-launcher)
 
 ![Statut](https://img.shields.io/badge/Statut-Alpha-9a6700?style=flat-square) ![Tauri](https://img.shields.io/badge/Tauri-2-333333?style=flat-square&logo=tauri) ![Rust](https://img.shields.io/badge/Rust-Desktop-333333?style=flat-square&logo=rust) ![React](https://img.shields.io/badge/React-TypeScript-333333?style=flat-square&logo=react)
 
-Un **client desktop indépendant pour Ravel** : accès aux serveurs Foundry, au Codex, aux ressources Pathfinder et au suivi de l'état des services. Tauri 2, Rust, React et TypeScript. Code public ; distribution en préparation.
+**Le Codex raconte le monde. Le launcher vous y emmène.**
 
-[Voir le projet](https://github.com/Saurusius/ravel-launcher) · [Feuille de route](https://github.com/Saurusius/ravel-launcher#feuille-de-route)
+Client desktop indépendant : accès aux serveurs Foundry, au Codex, aux raccourcis Pathfinder et au suivi de l'état des services. L'installateur est en préparation.
+
+📌 [Feuille de route](https://github.com/Saurusius/ravel-launcher#feuille-de-route) · 📄 [Licence du code et conditions des visuels](https://github.com/Saurusius/ravel-launcher/blob/main/NOTICE.md)
+
+### ⚒️ [ForgeFlow PF2e — Ravel Forge](https://github.com/Saurusius/forgeflow-pf2e)
+
+![Statut](https://img.shields.io/badge/Statut-Prototype-9a6700?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-16-333333?style=flat-square&logo=nextdotjs) ![React](https://img.shields.io/badge/React-19-333333?style=flat-square&logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript)
+
+Assistant web d'artisanat Pathfinder 2e : gestion des artisans, catalogue d'équipement, calcul des coûts et suivi des projets de fabrication, avec stockage local.
+
+🧪 Application en cours de développement.
+
+---
 
 ## 🎮 Mini-jeux Foundry VTT
 
-### 🃏 Dragon's Ante
+![Compatibilité](https://img.shields.io/badge/Compatibilit%C3%A9-Foundry%20VTT%2014-7b2d2d?style=flat-square) ![Licence](https://img.shields.io/badge/Licence-MIT-2f855a?style=flat-square)
 
-[![Release](https://img.shields.io/github/v/release/Saurusius/dragons-ante?display_name=tag&style=flat-square)](https://github.com/Saurusius/dragons-ante/releases/latest)
-[![Foundry](https://img.shields.io/badge/Foundry-v14-7b2d2d?style=flat-square)](https://foundryvtt.com/)
+### 🐉 [Dragon's Ante](https://github.com/Saurusius/dragons-ante)
 
-Un **poker roguelite fantasy pour Foundry VTT** : mains, Atouts, multiplicateurs, progression et Chroniques du Dragon.
+[![Dernière release](https://img.shields.io/github/v/release/Saurusius/dragons-ante?display_name=tag&style=flat-square&color=2f855a)](https://github.com/Saurusius/dragons-ante/releases/latest)
 
-[Voir le projet](https://github.com/Saurusius/dragons-ante) · [Dernière release](https://github.com/Saurusius/dragons-ante/releases/latest)
+Poker roguelite fantasy : composez vos mains, combinez les Atouts, multipliez votre score et inscrivez vos exploits dans les Chroniques du Dragon.
 
----
+### 👑 [Le Jeu des Six Couronnes](https://github.com/Saurusius/six-crowns-kingmaker-card-game)
 
-### 👑 Le Jeu des Six Couronnes
+[![Dernière release](https://img.shields.io/github/v/release/Saurusius/six-crowns-kingmaker-card-game?display_name=tag&style=flat-square&color=2f855a)](https://github.com/Saurusius/six-crowns-kingmaker-card-game/releases/latest)
 
-[![Release](https://img.shields.io/github/v/release/Saurusius/six-crowns-kingmaker-card-game?display_name=tag&style=flat-square)](https://github.com/Saurusius/six-crowns-kingmaker-card-game/releases/latest)
-[![Foundry](https://img.shields.io/badge/Foundry-v14-7b2d2d?style=flat-square)](https://foundryvtt.com/)
+Jeu de cartes tactique inspiré des Terres Dérobées : trois lignes d'affrontement, decks, collection, boosters, sortilèges, solo et arène PvP en bêta.
 
-Un **jeu de cartes tactique complet** intégré à Foundry VTT et inspiré des Terres Dérobées : affrontements sur trois lignes, collection, decks, boosters, sortilèges, solo et PvP en bêta.
+### 🎣 [Hameçons & Couronnes](https://github.com/Saurusius/hamecons-et-couronnes)
 
-[Voir le projet](https://github.com/Saurusius/six-crowns-kingmaker-card-game) · [Dernière release](https://github.com/Saurusius/six-crowns-kingmaker-card-game/releases/latest)
+[![Dernière release](https://img.shields.io/github/v/release/Saurusius/hamecons-et-couronnes?display_name=tag&style=flat-square&color=2f855a)](https://github.com/Saurusius/hamecons-et-couronnes/releases/latest)
 
----
-
-### 🎣 Hameçons & Couronnes
-
-[![Release](https://img.shields.io/github/v/release/Saurusius/hamecons-et-couronnes?display_name=tag&style=flat-square)](https://github.com/Saurusius/hamecons-et-couronnes/releases/latest)
-[![Foundry](https://img.shields.io/badge/Foundry-v14-7b2d2d?style=flat-square)](https://foundryvtt.com/)
-
-Un **mini-jeu de pêche complet pour Foundry VTT** : 18 zones, 144 poissons, poissons boss en plusieurs phases, jour/nuit, catalogue, classement, progression par profil et arbres de talents.
-
-[Voir le projet](https://github.com/Saurusius/hamecons-et-couronnes) · [Dernière release](https://github.com/Saurusius/hamecons-et-couronnes/releases/latest)
+Mini-jeu de pêche et de progression : 18 zones, 144 poissons, 18 boss, cycle jour/nuit, catalogue, classement, talents et Vague des Trophées.
 
 ---
 
-## 🧰 Outils Foundry VTT
+## 🧰 Outils pour les MJ et les joueurs
 
-| Projet | Description | Version |
-|---|---|---|
-| 📻 **[Foundry FM](https://github.com/Saurusius/foundry-fm)** | Lecteur YouTube synchronisé pour Foundry : contrôle MJ, playlists, file de lecture, boucle, volume et préférences par joueur. | [![Release](https://img.shields.io/github/v/release/Saurusius/foundry-fm?display_name=tag&style=flat-square)](https://github.com/Saurusius/foundry-fm/releases/latest) |
-| 🛡️ **[Foundry Guardian](https://github.com/Saurusius/foundry-guardian)** | Aide à répartir les responsabilités administratives, à gérer les accès Guardian et les comptes utilisateurs du monde. | [![Release](https://img.shields.io/github/v/release/Saurusius/foundry-guardian?display_name=tag&style=flat-square)](https://github.com/Saurusius/foundry-guardian/releases/latest) |
+![Compatibilité](https://img.shields.io/badge/Compatibilit%C3%A9-Foundry%20VTT%2014-7b2d2d?style=flat-square) ![Licence](https://img.shields.io/badge/Licence-MIT-2f855a?style=flat-square)
 
-Tous mes modules Foundry publics sont actuellement développés pour **Foundry VTT v14**.
+### 📻 [Foundry FM](https://github.com/Saurusius/foundry-fm)
 
----
+[![Dernière release](https://img.shields.io/github/v/release/Saurusius/foundry-fm?display_name=tag&style=flat-square&color=2f855a)](https://github.com/Saurusius/foundry-fm/releases/latest)
 
-## ⚒️ Pathfinder 2e
+Lecteur YouTube synchronisé : playlists, file d'attente et contrôle de la diffusion par le MJ, avec volume et personnalisation individuels.
 
-### 🔨 ForgeFlow PF2e — Ravel Forge
+### 🛡️ [Foundry Guardian](https://github.com/Saurusius/foundry-guardian)
 
-Une application web dédiée à **l'artisanat Pathfinder 2e** : artisans, catalogue d'équipement, calculs de fabrication et suivi des projets. Prototype en Next.js, React, TypeScript et Tailwind CSS, avec stockage local.
+[![Dernière release](https://img.shields.io/github/v/release/Saurusius/foundry-guardian?display_name=tag&style=flat-square&color=2f855a)](https://github.com/Saurusius/foundry-guardian/releases/latest)
 
-[Voir le projet](https://github.com/Saurusius/forgeflow-pf2e)
+Assistant d'administration pour les mondes à plusieurs MJ : gestion des utilisateurs, des administrateurs Guardian et des accès aux réglages sensibles. Il complète les permissions de Foundry sans les remplacer.
 
 ---
 
-## 🧪 Dans l'atelier
+## 🛠️ Mon atelier technique
 
-Je développe régulièrement autour de :
+**💻 Applications desktop, web et interfaces**
 
-- 🎲 mini-jeux et systèmes de jeu pour Foundry VTT ;
-- 🧙 outils pour MJ, joueurs et campagnes Pathfinder 2e ;
-- 🖥️ interfaces de jeu et expériences interactives ;
-- 🃏 jeux de cartes, roguelikes et prototypes inspirés du jeu vidéo ;
-- 🔧 automatisations et outils destinés aux communautés JDR.
+![Rust](https://img.shields.io/badge/Rust-333333?style=flat-square&logo=rust)
+![Tauri](https://img.shields.io/badge/Tauri-333333?style=flat-square&logo=tauri)
+![React](https://img.shields.io/badge/React-333333?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-333333?style=flat-square&logo=nextdotjs)
+![Vite](https://img.shields.io/badge/Vite-333333?style=flat-square&logo=vite)
+![TypeScript](https://img.shields.io/badge/TypeScript-333333?style=flat-square&logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-333333?style=flat-square&logo=tailwindcss)
 
-> J'aime surtout transformer une idée un peu débile lancée à 2 h du matin en véritable projet fonctionnel le lendemain.  
-> Ce qui est probablement une mauvaise méthode de gestion de projet, mais étonnamment efficace.
+**🎲 Modules, jeux et automatisation**
 
----
+![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=flat-square&logo=javascript)
+![CSS](https://img.shields.io/badge/CSS-333333?style=flat-square&logo=css3)
+![Handlebars](https://img.shields.io/badge/Handlebars-333333?style=flat-square&logo=handlebarsdotjs)
+![JSON](https://img.shields.io/badge/JSON-333333?style=flat-square&logo=json)
+![Python](https://img.shields.io/badge/Python-333333?style=flat-square&logo=python)
+![Foundry VTT](https://img.shields.io/badge/Foundry_VTT-333333?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-333333?style=flat-square&logo=githubactions)
 
-## 🛠️ Technologies
-
-![Rust](https://img.shields.io/badge/Rust-333333?logo=rust)
-![Tauri](https://img.shields.io/badge/Tauri-333333?logo=tauri)
-![React](https://img.shields.io/badge/React-333333?logo=react)
-![Vite](https://img.shields.io/badge/Vite-333333?logo=vite)
-![JavaScript](https://img.shields.io/badge/JavaScript-333333?logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-333333?logo=typescript)
-![Next.js](https://img.shields.io/badge/Next.js-333333?logo=nextdotjs)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-333333?logo=tailwindcss)
-![CSS](https://img.shields.io/badge/CSS-333333?logo=css3)
-![Handlebars](https://img.shields.io/badge/Handlebars-333333?logo=handlebarsdotjs)
-![Python](https://img.shields.io/badge/Python-333333?logo=python)
-![Foundry VTT](https://img.shields.io/badge/Foundry_VTT-333333)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-333333?logo=githubactions)
+> J'aime surtout transformer une idée un peu débile lancée à 2 h du matin en véritable projet fonctionnel le lendemain. Ce qui est probablement une mauvaise méthode de gestion de projet, mais étonnamment efficace.
 
 ---
 
-## 🤝 Contributions
+## 🤝 Open source et contributions
 
-Les retours, rapports de bugs et propositions sont les bienvenus via les issues et pull requests de chaque dépôt. Les versions stables des modules sont publiées sur GitHub Releases. Consultez la licence propre à chaque projet avant de redistribuer son code ou ses contenus.
+- 📜 Mes cinq modules personnels Foundry VTT sont sous licence **MIT**. Les contenus tiers restent soumis à leurs propres conditions.
+- 🔥 Les projets estampillés **Ravel** suivent leurs propres conditions ; consultez la licence et les mentions de chaque dépôt avant toute réutilisation.
+- 🐛 Les bugs et les suggestions sont les bienvenus dans les issues.
+- 🧪 Les contributions passent par pull request et validation avant intégration.
+- 📦 Les versions publiées des modules sont disponibles via GitHub Releases.
 
 ## ☕ Soutenir mes créations
 
-Mes projets sont développés sur mon temps libre et évoluent beaucoup grâce aux retours des joueurs et de la communauté.
+Mes projets sont développés sur mon temps libre et évoluent grâce aux retours des joueurs et de la communauté.
 
-[![Soutenez-moi sur Ko-fi](https://img.shields.io/badge/Ko--fi-Soutenir_mes_projets-333333?logo=kofi)](https://ko-fi.com/Saurusius)
+[![Soutenez-moi sur Ko-fi](https://img.shields.io/badge/Ko--fi-Soutenir_mes_projets-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/Saurusius)
 
 ---
 
 <div align="center">
 
-### 🔗 [GitHub](https://github.com/Saurusius) · [Ko-fi](https://ko-fi.com/Saurusius)
+**[🎲 Mes dépôts publics](https://github.com/Saurusius?tab=repositories) · [☕ Ko-fi](https://ko-fi.com/Saurusius)**
 
 *Café, Monster, le petit déjeuner des champions.*
 
