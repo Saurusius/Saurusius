@@ -30,12 +30,6 @@ Client desktop indépendant : accès aux serveurs Foundry, au Codex, aux raccour
 
 📌 [Feuille de route](https://github.com/Saurusius/ravel-launcher#feuille-de-route) · 📄 [Licence du code et conditions des visuels](https://github.com/Saurusius/ravel-launcher/blob/main/NOTICE.md)
 
-### ⚒️ [ForgeFlow PF2e — Ravel Forge](https://github.com/Saurusius/forgeflow-pf2e)
-
-![Statut](https://img.shields.io/badge/Statut-Prototype-9a6700?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-16-333333?style=flat-square&logo=nextdotjs) ![React](https://img.shields.io/badge/React-19-333333?style=flat-square&logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript)
-
-Assistant web d'artisanat Pathfinder 2e : gestion des artisans, catalogue d'équipement, calcul des coûts et suivi des projets de fabrication, avec stockage local.
-
 🧪 Application en cours de développement.
 
 ---
